@@ -193,6 +193,14 @@
                 (add-to-list 'auto-mode-alist '("\\.yml\\'" . yaml-ts-mode))
               '';
             };
+            zig-mode = lib.hm.dag.entryAnywhere {
+              packages = epkgs: [ epkgs.zig-mode ];
+              elisp = ''
+                (require 'zig-mode)
+                (add-to-list 'auto-mode-alist '("\\.zig\\'" . zig-mode))
+                (add-to-list 'auto-mode-alist '("\\.zon\\'" . zig-mode))
+              '';
+            };
           };
         };
         zfs.homeLinks = [
