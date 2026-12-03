@@ -169,6 +169,7 @@ in
           editheader = true;
           regex = true;
         };
+        ldap_uris = lib.mkForce [ "ldaps://sso.vanpetegem.be:636" ];
         "sieve_script customspamfilter" = {
           path = pkgs.writeText "custom-spam.sieve" ''
             require ["fileinto", "regex"];
