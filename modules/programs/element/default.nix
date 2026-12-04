@@ -2,7 +2,6 @@
   config,
   lib,
   pkgs,
-  unstablePkgs,
   ...
 }:
 
@@ -22,6 +21,6 @@ in
         type = "cache";
       }
     ];
-    home-manager.users.${username}.home.packages = [ unstablePkgs.gomuks-desktop ];
+    home-manager.users.${username}.home.packages = [ pkgs.gomuks-desktop ];
   };
 }

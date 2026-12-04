@@ -2,7 +2,6 @@
   config,
   lib,
   pkgs,
-  unstablePkgs,
   ...
 }:
 
@@ -20,7 +19,7 @@ let
   launcher = import ./launcher.nix {
     inherit pkgs wrappedBemenu;
   };
-  color-picker = import ./color-picker.nix { inherit pkgs unstablePkgs; };
+  color-picker = import ./color-picker.nix { inherit pkgs; };
   screenshot = import ./screenshot.nix { inherit pkgs; };
   lock = pkgs.writeShellScript "lock" ''
     if [ "$(${pkgs.darkman}/bin/darkman get)" == "light" ]
@@ -41,16 +40,16 @@ let
     export _JAVA_AWT_WM_NONREPARENTING=1
     if [ "$DBUS_SESSION_BUS_ADDRESS" ]; then
         export DBUS_SESSION_BUS_ADDRESS
-        exec ${unstablePkgs.mango}/bin/mango
+        exec ${pkgs.mango}/bin/mango
     else
-        exec ${pkgs.dbus}/bin/dbus-run-session ${unstablePkgs.mango}/bin/mango
+        exec ${pkgs.dbus}/bin/dbus-run-session ${pkgs.mango}/bin/mango
     fi
   '';
   mango = pkgs.symlinkJoin {
-    name = "mango-${unstablePkgs.mango.version}";
+    name = "mango-${pkgs.mango.version}";
     paths = [
       baseWrapper
-      unstablePkgs.mango
+      pkgs.mango
     ];
     strictDeps = false;
     nativeBuildInputs = with pkgs; [
@@ -75,7 +74,7 @@ let
         WAYLAND_DISPLAY="$(${pkgs.findutils}/bin/find /run/user/$UID -mindepth 1 -maxdepth 1 -type s -name wayland-\*)"
         if [ -S "WAYLAND_DISPLAY" ]
         then
-          ${unstablePkgs.mango}/bin/mmsg dispatch reload_config
+          ${pkgs.mango}/bin/mmsg dispatch reload_config
         fi
     fi
   '';
@@ -316,7 +315,7 @@ in
       programs = {
         waybar = {
           enable = true;
-          package = unstablePkgs.waybar;
+          package = pkgs.waybar;
           settings = {
             mainBar = {
               spacing = 2;

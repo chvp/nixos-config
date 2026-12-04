@@ -154,10 +154,7 @@
         in
         inputs.nixpkgs.lib.nixosSystem {
           inherit lib system;
-          specialArgs = {
-            modulesPath = toString (nixpkgs + "/nixos/modules");
-            unstablePkgs = pkgs;
-          };
+          specialArgs.modulesPath = toString (nixpkgs + "/nixos/modules");
           baseModules = import (nixpkgs + "/nixos/modules/module-list.nix");
           modules = [
             inputs.accentor.nixosModules.default
