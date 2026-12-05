@@ -13,11 +13,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795810467,
-        "narHash": "sha256-UNddChe6yWXGyEB//vYY+Kefsff2tltx6u6hPhsOyw0=",
+        "lastModified": 1796423374,
+        "narHash": "sha256-0rHQib87UfoLEuUPf60iInwt+rRe6BVycDEuPt8jr8s=",
         "owner": "accentor",
         "repo": "flake",
-        "rev": "7c22c45713a07ed07e4c0a260ab1041e16565f33",
+        "rev": "03b0174f61e7dc03640df2d8daa0067198d0307b",
         "type": "github"
       },
       "original": {
@@ -33,11 +33,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796371886,
-        "narHash": "sha256-N0L/8sHLbcO/V0B2r1cxqK7oWs7JLozMHs+1wYXRJlg=",
+        "lastModified": 1796424050,
+        "narHash": "sha256-kdUZfWCZiDLcnqTrKCSNfKDWLannvE1A6h0Xrk1LpUQ=",
         "owner": "accentor",
         "repo": "api",
-        "rev": "645ba304f99c8e7c20bdd5599ddc9ea22e157253",
+        "rev": "d0ab46c9355133e3229cff1c7b824f77a01a4ccf",
         "type": "github"
       },
       "original": {
@@ -53,11 +53,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795810787,
-        "narHash": "sha256-liwz6JbcPwDaCn+CAHju/f16nN9efgOWI3Ggqp6iI9Y=",
+        "lastModified": 1796423230,
+        "narHash": "sha256-hs+RUtLagm6ECmJr7VHW2JDwGMJV7Kad5UYFHrzobM4=",
         "owner": "accentor",
         "repo": "desktop",
-        "rev": "f2458fb14ef3c1996b8d3b39775ecab704f811df",
+        "rev": "7600bac96a9ca453aa003c4fb66f90354ac0ca1a",
         "type": "github"
       },
       "original": {
@@ -73,11 +73,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795811137,
-        "narHash": "sha256-dXLmR4yh1x7iE08jwb2r2v3vK7jx1qgbQsI5i0lVwQQ=",
+        "lastModified": 1796424160,
+        "narHash": "sha256-ZIMcoE++emX13Bsf7k5D6MOjOcYwEqWngawaoyl/978=",
         "owner": "accentor",
         "repo": "web",
-        "rev": "0c703be45b48f6fe70b1d03017ca2b4b9fa93130",
+        "rev": "2797711346fe04cdaacf48cc5e086540c7883588",
         "type": "github"
       },
       "original": {
@@ -129,11 +129,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795852392,
-        "narHash": "sha256-yEZLUggmZAY6sMg2gA19BCd3iBe7tDyCoMcsZOq/BSo=",
+        "lastModified": 1796422078,
+        "narHash": "sha256-Yp8bZAKk4YBnaN4Ch8DEurp1h7lCgIxoaHXhB4r/GcE=",
         "ref": "refs/heads/main",
-        "rev": "b334fe61536efc98ab4df7f000c017e4722c5166",
-        "revCount": 119,
+        "rev": "1be7f52ceba64257907b597e69135e884cedf2fe",
+        "revCount": 124,
         "type": "git",
         "url": "https://git.chvp.be/chvp/de-lijst"
       },
@@ -170,11 +170,11 @@
         "nixpkgs-stable": "nixpkgs-stable"
       },
       "locked": {
-        "lastModified": 1796395185,
-        "narHash": "sha256-OWU5aDtMcPom3qOQTlD9gUtqtuwDka6Lic0vB3xV98g=",
+        "lastModified": 1796428468,
+        "narHash": "sha256-74KHuRf0sHu3oQLacosOVPzfOHHvwcy7uPWTtVKr24s=",
         "owner": "nix-community",
         "repo": "emacs-overlay",
-        "rev": "90449061f7bafc86b5075622165b397f87d8ee0b",
+        "rev": "a1b4bccd30039a4137da7b91c11f0b89997c7fd3",
         "type": "github"
       },
       "original": {
@@ -190,11 +190,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795852468,
-        "narHash": "sha256-S+dJei9RYsqkCGQKTQmUWWDxALwZUu8bk83x9P4l+O8=",
+        "lastModified": 1796422158,
+        "narHash": "sha256-yT+CrrNHAsBp2wrFmjwE9jYbKiwlwsgpWp5Gy2tl1Fo=",
         "ref": "refs/heads/main",
-        "rev": "35de01a3987c2223d0a147353f02fd25c71574c7",
-        "revCount": 92,
+        "rev": "44e236653a357223203b68090f3ff607012d7fa5",
+        "revCount": 97,
         "type": "git",
         "url": "https://git.chvp.be/chvp/entrance-exam"
       },
@@ -443,11 +443,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795809757,
-        "narHash": "sha256-enNzJRJRvnShTnIMyYjXxWsz+Y4FfQGQy+qnX5CZYJM=",
+        "lastModified": 1796423699,
+        "narHash": "sha256-n4Zmw+pnlrLNU57kq20SIkCNMPrboWgp7OdopP3wx5A=",
         "owner": "chvp",
         "repo": "tetris",
-        "rev": "de4a266055577c6aafee7f5aa17c4a1d5259c557",
+        "rev": "d85d45f1e15888e1f9b67a85fc42cccfaf2820a2",
         "type": "github"
       },
       "original": {
