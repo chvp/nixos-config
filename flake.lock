@@ -170,11 +170,11 @@
         "nixpkgs-stable": "nixpkgs-stable"
       },
       "locked": {
-        "lastModified": 1796726491,
-        "narHash": "sha256-Ayr/nnf2BEqcLpsyCdG1SJH4dNGdkeVISFJ77LOkuUc=",
+        "lastModified": 1796787182,
+        "narHash": "sha256-VJ4hhgPbJvrseMXwRg6AmWE0jvCAkK4gTmnhhhjjB94=",
         "owner": "nix-community",
         "repo": "emacs-overlay",
-        "rev": "6bf287d8cb86114756941b9e6eb4a8ab02938bfd",
+        "rev": "875ac0e1c6bfacc2fdca81421e2b06ade5307c00",
         "type": "github"
       },
       "original": {
@@ -251,11 +251,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796710576,
-        "narHash": "sha256-CtXp+8J+20o1ujJIWB8DDrRlKYeEKhdS8BHajrOI93E=",
+        "lastModified": 1796789784,
+        "narHash": "sha256-WnMolpg8hxvE1yzIKxxQFkbpLQLkuvd9MYSG6LyC0Z0=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "8eb1f6c4d3ab977a0d154dd4f057cdebefaacc1e",
+        "rev": "1748513f6af128eedd2a23996c0b7b0b7dfcfda8",
         "type": "github"
       },
       "original": {
@@ -364,16 +364,16 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1796497007,
-        "narHash": "sha256-OLXAYm7X3o5DT6GcQrD/RzZ5EzR1gPrAja/KVTvVoYI=",
+        "lastModified": 1796465000,
+        "narHash": "sha256-XLk/3XG8HewsCup96zvoSelliDgIY5J/uQJTBHFRLLk=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "3c1b4aef12b6d7161428c0a4caf721a9ebc69277",
+        "rev": "c8885d2a398f53541d10ffc942829889bb43c941",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "nixos-26.05",
+        "ref": "nixos-26.11",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -407,11 +407,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796748896,
-        "narHash": "sha256-L1Kb0YDFZzAg/PPQQ/5HXCWbkJp2aQdSAUI0w8ENP00=",
+        "lastModified": 1796788972,
+        "narHash": "sha256-1iytXllryyyrfn45WwFtAlEznsbh6Qx53br0viSC2H8=",
         "owner": "rycee",
         "repo": "nur-expressions",
-        "rev": "31ca1a580afe0feb79f62f11f83bd5c6bbaf6763",
+        "rev": "1078dce9f0397341d558818aad5a4c931ce4ce93",
         "type": "gitlab"
       },
       "original": {
