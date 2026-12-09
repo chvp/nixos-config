@@ -165,8 +165,8 @@ in
       services.darkman = {
         enable = true;
         settings = {
-          lat = 51.0;
-          lng = 3.7;
+          lat = 68.4;
+          lng = 17.4;
           usegeoclue = false;
           dbusserver = true;
           portal = true;
