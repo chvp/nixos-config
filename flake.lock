@@ -231,11 +231,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793686154,
-        "narHash": "sha256-Zb/0L3soxrkfcrywpfp0J++0WFLB3tzh0Xtx9up+VNc=",
+        "lastModified": 1796777749,
+        "narHash": "sha256-qcyNjaO/v0malsq7dh6Q8xyRVg1Q5GuRKPokD8iQVCM=",
         "owner": "cachix",
         "repo": "git-hooks.nix",
-        "rev": "204b6977e00caac19e2313015a598543ca7be150",
+        "rev": "98ad280009bf252197b1ea9f47830b1792c48659",
         "type": "github"
       },
       "original": {
@@ -335,11 +335,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796296080,
-        "narHash": "sha256-YM5u68kNV85rNzmcd3+Xv13oiQU7I5pexeonfVAG/cE=",
+        "lastModified": 1797352308,
+        "narHash": "sha256-FEOifA8Hul6rKAxjx9UUADvaijtTVyupQk4lHM82WA4=",
         "owner": "chvp",
         "repo": "nixos-mailserver",
-        "rev": "c42720f5dcb4b17c48143b81095d1895101a3124",
+        "rev": "395a46e4718c2b202f42b3403055b3e7299d50de",
         "type": "gitlab"
       },
       "original": {
