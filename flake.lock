@@ -272,11 +272,11 @@
         "spectrum": "spectrum"
       },
       "locked": {
-        "lastModified": 1796148669,
-        "narHash": "sha256-fFQUHk4pH4UgU3KfdW5+FxER3kft7UjLhJDoO3Me0RA=",
+        "lastModified": 1797351242,
+        "narHash": "sha256-D4n44J81bjhP085/o19S06dahgpWmlGkXPxO8gElU90=",
         "owner": "microvm-nix",
         "repo": "microvm.nix",
-        "rev": "b3d2faec8b67921d5ddbd424c52bef040f5d17d7",
+        "rev": "91955f008353105b2d84826646df581f7e39f223",
         "type": "github"
       },
       "original": {
@@ -463,11 +463,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796991891,
-        "narHash": "sha256-dfJrohs8nboIg5TyedvaWBeFUY9aZWoJGHJYXVyOFhQ=",
+        "lastModified": 1797337494,
+        "narHash": "sha256-CqCS/yN3uKORFVkjopjaWJKXqwVOZTJWBu7YZiJASw4=",
         "ref": "refs/heads/main",
-        "rev": "59163a9df677dc1a6180960bf6383cb00fab4122",
-        "revCount": 382,
+        "rev": "241e47cf08ed5db0772ea4d1502f4407a091d959",
+        "revCount": 383,
         "type": "git",
         "url": "https://git.chvp.be/chvp/www.chvp.be"
       },
