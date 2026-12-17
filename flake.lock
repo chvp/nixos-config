@@ -170,11 +170,11 @@
         "nixpkgs-stable": "nixpkgs-stable"
       },
       "locked": {
-        "lastModified": 1797485943,
-        "narHash": "sha256-K6jjS3iW5mQvwRgTpnJEBaMXCqZaXX11etV1QOj7Ar8=",
+        "lastModified": 1797522168,
+        "narHash": "sha256-DS67b3IUeDbGEmlP7lESpHeYTBA7il1GXlXS087TonA=",
         "owner": "nix-community",
         "repo": "emacs-overlay",
-        "rev": "e4389dfb9648c41080e519c3cc49a7d0cc928497",
+        "rev": "687cb7fb16eca01deb07d2d5b77eb7c8dc7f7102",
         "type": "github"
       },
       "original": {
@@ -351,11 +351,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797333387,
-        "narHash": "sha256-Tc0WyYoS6/KxHqm+f/ooxVXN+gkCKskTbI52wMeiFdI=",
-        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+        "lastModified": 1797460341,
+        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143173.0e38b80e8995/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -463,11 +463,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797420280,
-        "narHash": "sha256-JZPuT4QyAwm26yhrOZSKmeYSAkzO7yZOEfH4xmWsRn0=",
+        "lastModified": 1797524711,
+        "narHash": "sha256-5wo7aO0Ek28r7hhAuHcB6l60dJSusWvHTZz2wvtmcy8=",
         "ref": "refs/heads/main",
-        "rev": "691e8f7be13e78b3dfec90a5bd5b9dcdc226d7b9",
-        "revCount": 384,
+        "rev": "a6cc420a3bfff2317215f05965dfcc7d9a6d96b2",
+        "revCount": 385,
         "type": "git",
         "url": "https://git.chvp.be/chvp/www.chvp.be"
       },
