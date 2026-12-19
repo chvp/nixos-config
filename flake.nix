@@ -141,7 +141,6 @@
                   "steam-runtime"
                   "steam-unwrapped"
                 ];
-              permittedInsecurePackages = [ "olm-3.2.16" ];
             };
           };
           lib = (
