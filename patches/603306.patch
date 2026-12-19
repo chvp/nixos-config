@@ -1,0 +1,53 @@
+diff --git a/doc/release-notes/rl-2705.section.md b/doc/release-notes/rl-2705.section.md
+index 0325004f6add2a..486070536abbd1 100644
+--- a/doc/release-notes/rl-2705.section.md
++++ b/doc/release-notes/rl-2705.section.md
+@@ -70,6 +70,8 @@
+   CLI interface has changed, and coverage files generated before may be rejected.
+   See the [upstream changelog](https://github.com/gcovr/gcovr/blob/8.9/CHANGELOG.rst) for details.
+ 
++- `mautrix-whatsapp` has been updated to 26.12, which now builds with goolm by default, and the `withGoolm` argument was removed.
++
+ - `gpaste` has been updated from 45.5 to [51.3](https://github.com/Keruspe/GPaste/blob/v51.3/NEWS).
+   It is now a GTK 4 and libadwaita application, which drops the GTK 3 `libgpaste-gtk3` library, and its D-Bus interface moved to `org.gnome.GPaste3`, so third-party clients need updating.
+   The GNOME Shell extension requires GNOME Shell 51.
+diff --git a/pkgs/by-name/ma/mautrix-whatsapp/package.nix b/pkgs/by-name/ma/mautrix-whatsapp/package.nix
+index 0e8df165bfc7ac..f8e06b3b4c515e 100644
+--- a/pkgs/by-name/ma/mautrix-whatsapp/package.nix
++++ b/pkgs/by-name/ma/mautrix-whatsapp/package.nix
+@@ -5,31 +5,21 @@
+   fetchFromGitHub,
+   testers,
+   mautrix-whatsapp,
+-  olm,
+-  # This option enables the use of an experimental pure-Go implementation of
+-  # the Olm protocol instead of libolm for end-to-end encryption. Using goolm
+-  # is not recommended by the mautrix developers, but they are interested in
+-  # people trying it out in non-production-critical environments and reporting
+-  # any issues they run into.
+-  withGoolm ? false,
+ }:
+ 
+ buildGoModule (finalAttrs: {
+   pname = "mautrix-whatsapp";
+-  version = "26.11";
+-  tag = "v0.2611.0";
++  version = "26.12";
++  tag = "v0.2612.0";
+ 
+   src = fetchFromGitHub {
+     owner = "mautrix";
+     repo = "whatsapp";
+     inherit (finalAttrs) tag;
+-    hash = "sha256-mu2ZnyPHf5ej+lsDnxfa+kYGoBWmV1Oju0E1yLerkI8=";
++    hash = "sha256-9876F5g9mVCOjRGOjGDE73aDvyhf3BoPBFOnKpjor5M=";
+   };
+ 
+-  buildInputs = lib.optional (!withGoolm) olm;
+-  tags = lib.optional withGoolm "goolm";
+-
+-  vendorHash = "sha256-QRtDB7doOsmPDXX7jbzjX5Ah3ZO9Hh+r6QT8G2NI67s=";
++  vendorHash = "sha256-wKhwwUMlRWqz2snzlfqp2EwabQuus3ZhHpzIf3g2Mes=";
+ 
+   ldflags = [
+     "-s"
