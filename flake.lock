@@ -312,11 +312,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797933450,
-        "narHash": "sha256-xjuiIqhOLyxfK163UxnnctDbedzKKRkDQzD9FY74Fig=",
+        "lastModified": 1798198005,
+        "narHash": "sha256-t14xMSez8GbHLJc1ZN+X1s1xQcZmaor+Tbjhg5WeeJ0=",
         "owner": "nixos",
         "repo": "nixos-hardware",
-        "rev": "aad6797258890a23f1199530403b552d09c75ac6",
+        "rev": "59f3954e7d118fec6b5e002821e36bbf5d246bab",
         "type": "github"
       },
       "original": {
@@ -463,11 +463,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797524711,
-        "narHash": "sha256-5wo7aO0Ek28r7hhAuHcB6l60dJSusWvHTZz2wvtmcy8=",
+        "lastModified": 1798189812,
+        "narHash": "sha256-cMTrfSshN3le7GDP4eFrznhEUpL58lJv7AJsFExZn2Y=",
         "ref": "refs/heads/main",
-        "rev": "a6cc420a3bfff2317215f05965dfcc7d9a6d96b2",
-        "revCount": 385,
+        "rev": "e4393a4e0e1f988c1a649c3c131cea268b5a2b1d",
+        "revCount": 386,
         "type": "git",
         "url": "https://git.chvp.be/chvp/www.chvp.be"
       },
