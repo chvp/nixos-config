@@ -13,11 +13,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797681442,
-        "narHash": "sha256-XtMgfm1WuAa45xBnioCv84F7ocOT+IH/hHUwscJGj1I=",
+        "lastModified": 1798285543,
+        "narHash": "sha256-1JXNA9XiFL5bIlzeMqYFfRytKDsCC4PnaR8PfI0z/PI=",
         "owner": "accentor",
         "repo": "flake",
-        "rev": "59b7182b9f327775c5fdbc233bbf1baa8ad2e78a",
+        "rev": "c4ef4fa613bb7b974e0dedb2367cfc590df1544c",
         "type": "github"
       },
       "original": {
@@ -33,11 +33,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797681763,
-        "narHash": "sha256-BWYiwcghGayrNmV5Mb3Cg0mBOV5Sx7ll3TkFUUiJ+Sc=",
+        "lastModified": 1798285927,
+        "narHash": "sha256-3RXzS/MzERXlhNerMKZRJ2oIJdrl/Idk9TQ5ecVfnG8=",
         "owner": "accentor",
         "repo": "api",
-        "rev": "113018cc23f4a77aa42240037e47d3b9ec340651",
+        "rev": "daf17f144b441e42dbd48fbf25dbed92e3b89aeb",
         "type": "github"
       },
       "original": {
@@ -53,11 +53,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797681254,
-        "narHash": "sha256-BLNahsmf6F/6n6M8UEV00W62lVLLakkJsFiRKEeihUE=",
+        "lastModified": 1798286605,
+        "narHash": "sha256-QhI2qhjRurinE3KAQzk3QmbqK6npOxm20qgzEKdhXKY=",
         "owner": "accentor",
         "repo": "desktop",
-        "rev": "d5fd069c5e1f8c6bec5909f7210af692e0efdc89",
+        "rev": "686875bab885f80fb8d23dca8133ca9d378defdd",
         "type": "github"
       },
       "original": {
@@ -73,11 +73,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797681996,
-        "narHash": "sha256-+4XOKr1bQLNarlz5X+ANvi+BaRduSpxiDZFc1ioWTDo=",
+        "lastModified": 1798285770,
+        "narHash": "sha256-LdpHu1/7p+3a+cK5tj633tmaXdRX+v1xoQOjLIlnZ44=",
         "owner": "accentor",
         "repo": "web",
-        "rev": "75fe2e4de123000cbb33a091a9b8dcfc2a4d9b52",
+        "rev": "e8e1906e340ac29bdbcd6160db298e8542838dec",
         "type": "github"
       },
       "original": {
@@ -129,11 +129,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797678258,
-        "narHash": "sha256-uLmuIDHJ1NvYP3uYgIppCPi8+15bksxsQhkZvu4SG+c=",
+        "lastModified": 1798283357,
+        "narHash": "sha256-8rfZbYzbOoVfoxaRT2RfJuM1KrSba909QGXeHo9Gfi0=",
         "ref": "refs/heads/main",
-        "rev": "869e0a8b058267c4aff45e9f9fa116532775fe43",
-        "revCount": 142,
+        "rev": "5b711c7b067f24b3cfb351e9142901ce9811f7b1",
+        "revCount": 150,
         "type": "git",
         "url": "https://git.chvp.be/chvp/de-lijst"
       },
@@ -190,11 +190,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797678335,
-        "narHash": "sha256-2X5TtTf+Y/nJjbEWpj7m3eUrOp83hwLTqga74u+zlwY=",
+        "lastModified": 1798283424,
+        "narHash": "sha256-inCr0xmhrneKzkGlm9NeHxCZ3sWcCE1JRYYQvCDYMHw=",
         "ref": "refs/heads/main",
-        "rev": "12a80e58e8cbb44aa42e89ed365ca54d807da7b2",
-        "revCount": 113,
+        "rev": "15be029377973ab463889e5231147815c67ae023",
+        "revCount": 123,
         "type": "git",
         "url": "https://git.chvp.be/chvp/entrance-exam"
       },
@@ -443,11 +443,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797682085,
-        "narHash": "sha256-Y9pIX3hSw3zF5uNcPdVTCl5FWiJqsaOTzUdTjHsTmk0=",
+        "lastModified": 1798285351,
+        "narHash": "sha256-eUalVHCq7ahQg0QWbZtiekFXtJbY9/YOmdGR1b6hlk8=",
         "owner": "chvp",
         "repo": "tetris",
-        "rev": "b1da6b73d2a9e42b84e2bde16727fdf1d111de4d",
+        "rev": "fe0ce40ef70953bef49e32eaa968a02dbf64770a",
         "type": "github"
       },
       "original": {
