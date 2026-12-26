@@ -50,9 +50,9 @@ in
       transmission = {
         enable = true;
         package = pkgs.transmission_4.overrideAttrs (old: {
-          version = "4.1.4";
+          version = "4.1.5";
           src = old.src.overrideAttrs (oldSrc: {
-            hash = "sha256-gkb0Hl+ZVBhQCQSMapllRhoz4uK/lSv6o+Abpvxpyrs=";
+            hash = "sha256-DyRR1UFCGYBfuA/TCTh79m/hylfQLTmDM1j04chCQR0=";
           });
         });
         user = username;
