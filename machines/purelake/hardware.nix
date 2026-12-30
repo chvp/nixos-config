@@ -25,7 +25,6 @@
       ];
       kernelModules = [ ];
     };
-    kernelPackages = pkgs.linuxPackages_latest;
     kernelModules = [
       "kvm-amd"
       "nvidia"
