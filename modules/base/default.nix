@@ -74,6 +74,8 @@ in
       };
     };
 
+    boot.kernelPackages = pkgs.linuxPackages_7_3;
+
     console = {
       colors = [
         "51576d"
